@@ -29,7 +29,7 @@
 }
 
 .brand img {
-  border-radius: 50%;
+  display: block;
 }
 
 .brand:hover {
@@ -90,7 +90,6 @@
 
 .footer-bio img {
   flex: none;
-  border-radius: 50%;
 }
 
 .footer-name {
